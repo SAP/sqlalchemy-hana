@@ -410,27 +410,27 @@ wheels = [
 
 [[package]]
 name = "flake8-bugbear"
-version = "26.9.9"
+version = "26.11.22"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "flake8" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/37/98/eec3bb168ab5687fe029fd86129592db93c7b9bedb5b6ee8a00df946e756/flake8_bugbear-26.9.9.tar.gz", hash = "sha256:cdb8237a13af7210889cbdefb455901fabdc852f26df27239aed67993a62a758", size = 95985, upload-time = "2026-09-09T21:51:22Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/26/b4/2d6c97486396d8ab985537ce01de9048cff21b6c3f9d0029d261e1017132/flake8_bugbear-26.11.22.tar.gz", hash = "sha256:df1a764570a3047deb99c6c1309679277815ef48d7c9dada7e04973e2b327a10", size = 148709, upload-time = "2026-11-22T14:25:52.305Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/07/90/cf53eb910e440dfcd8587e416b0ab4115e07179131de563230435ebb3f2b/flake8_bugbear-26.9.9-py3-none-any.whl", hash = "sha256:388456baea764de719e2b004ef7cf66a3a86560e568897bf17b90708a5373b62", size = 43735, upload-time = "2026-09-09T21:51:20.666Z" },
+    { url = "https://files.pythonhosted.org/packages/46/ba/da7d4108baed185aecfc0c8cc8e64b2964f92a1897d3310b79c168ac94d3/flake8_bugbear-26.11.22-py3-none-any.whl", hash = "sha256:bc10d62be1dc512dc7825ee34c20492425370b209e47fb09a1dedd29eba49aca", size = 65763, upload-time = "2026-11-22T14:25:51.217Z" },
 ]
 
 [[package]]
 name = "flake8-builtins"
-version = "3.1.0"
+version = "3.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "flake8" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/49/d9/8c7f3e411e65ec169c95f5069a5307b2c5b3f258d3a3d2ecf0a09ecc63ad/flake8_builtins-3.1.0.tar.gz", hash = "sha256:10d29d7a81ba6546a26461e83ce1936644764a678ff6337b97a894ebc4db07c1", size = 18378, upload-time = "2025-10-25T13:45:58.587Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/7c/b9/2e42d77e5afe26439eba3df47c9764a4db2d88595531dea587afc3f9b823/flake8_builtins-3.2.0.tar.gz", hash = "sha256:f0c4cee9028711349b7bf18e9a04282a613fd426e56af00bcd0c3bb61ae25481", size = 18444, upload-time = "2026-11-01T10:24:32.991Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ba/a9/bf3f0e4b18002c0dc4ebe58c2950ae30a83ae82cf05a96d569818c7f0eb6/flake8_builtins-3.1.0-py3-none-any.whl", hash = "sha256:ac09803ddfcce7f67899d24b1ecf4f4bff303d8ebc07a0dde4a2a587cf9d9363", size = 18892, upload-time = "2025-10-25T13:45:56.881Z" },
+    { url = "https://files.pythonhosted.org/packages/b6/02/c7614f54d3fde51b8a20d91e14b012a01c78c2a481d36b5e8e40535a3d0b/flake8_builtins-3.2.0-py3-none-any.whl", hash = "sha256:192a00630f183b8e7b881e98def18aa20124581dde3a3e7be7a01a6effe3504b", size = 18757, upload-time = "2026-11-01T10:24:31.47Z" },
 ]
 
 [[package]]
@@ -468,19 +468,19 @@ wheels = [
 
 [[package]]
 name = "flake8-simplify"
-version = "0.30.0"
+version = "0.31.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "flake8" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/f0/33/c41fa08469da7586d1076d755ea713c7113e9f0215b6b4dbbedfcc147c95/flake8_simplify-0.30.0.tar.gz", hash = "sha256:61bff74fab73884e1ec12e472d67e7e789043028ff858e5f9af389d392d65b82", size = 33680, upload-time = "2026-01-01T13:32:22.806Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/3f/484e219a4ecc0242d36135ebe220470633dca035dcea9ce17ad72639db56/flake8_simplify-0.31.1.tar.gz", hash = "sha256:3830f39afed7dc76d6a6f4db006f5a460e1cb8ebe82e08c1d99c5f4e24fab26d", size = 19888, upload-time = "2026-10-06T14:52:31.849Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9b/d5/18a89f40c1a145a44d1fad825553be8131bcb727f5f2783d3727a2f4b2d0/flake8_simplify-0.30.0-py3-none-any.whl", hash = "sha256:c9f54a50d24780832a3f2bb7a687ef465b91f10d7cb4ea0845dff4b65d9c91f4", size = 26241, upload-time = "2026-01-01T13:32:20.988Z" },
+    { url = "https://files.pythonhosted.org/packages/11/58/0d4fd5b09de83c42e785b08c21b4bcd3e8f196284293a128037280475e40/flake8_simplify-0.31.1-py3-none-any.whl", hash = "sha256:642c1688a7308e00c6b2b2eb47b0cc66e6ee8440227b8540bab7d05e382279cc", size = 27446, upload-time = "2026-10-06T14:52:30.657Z" },
 ]
 
 [[package]]
 name = "flake8-tergeo"
-version = "26.9.24.0"
+version = "26.11.30.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "dependency-groups" },
@@ -494,21 +494,21 @@ dependencies = [
     { name = "packaging" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/b9/58/34ccd8317de076339586ef2c906c00c7f08c130e49fb13192033e7037c1b/flake8_tergeo-26.9.24.0.tar.gz", hash = "sha256:788a97a30056aee67f6e41f4c5c0d837aef7c52fd17c0c104d9c42e20dc0a9ac", size = 207179, upload-time = "2026-09-24T11:52:06.698Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1a/e2/f4d2f3d16af00baac8aa791da986843ec44b4b019a7aa6071aca67c49d94/flake8_tergeo-26.11.30.0.tar.gz", hash = "sha256:4ce36022f976f6fcd82c93680bb4f350bf5f0d5549fe7e07605863ec4274237f", size = 215566, upload-time = "2026-11-30T11:28:27.922Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b6/58/634fb1d22af8ffdd75fc07b0657a49ebb1a235371e00e84e3fca355d2300/flake8_tergeo-26.9.24.0-py3-none-any.whl", hash = "sha256:d4f6fbc9f150caaecd883d3750283fa0ac20be1e5a16bad7afc1f09a830fb458", size = 61782, upload-time = "2026-09-24T11:52:05.295Z" },
+    { url = "https://files.pythonhosted.org/packages/33/0f/0ca0633e33e8866c74683ee9a70b8751048a7f1644703a911f30e45c9780/flake8_tergeo-26.11.30.0-py3-none-any.whl", hash = "sha256:e8ba8e17777e9a22f3827f6f022ac5c293262f55357b6eb927bf8fe0bbe58d99", size = 62091, upload-time = "2026-11-30T11:28:26.587Z" },
 ]
 
 [[package]]
 name = "flake8-typing-imports"
-version = "1.17.0"
+version = "1.19.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "flake8" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/10/96/9d16adf5752cbf4ad8e47957c36a13749451aa60221ad350510bdfa966a0/flake8_typing_imports-1.17.0.tar.gz", hash = "sha256:ac7a328eca24ad5662bab58994cd1440412a5ca768cdf2d0705fbac767243ab2", size = 7509, upload-time = "2025-10-09T19:20:37.878Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/ad/e55a1b448a3ff55d52015c5213b53bc9938c8819ce6c52a7922065ac5077/flake8_typing_imports-1.19.0.tar.gz", hash = "sha256:3f9991d78015618913e4826fa8d74211227e86cd960fce3d84bc3b4ab213117c", size = 7798, upload-time = "2026-10-09T14:46:44.249Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/95/94/ab8f9ba92f7434c9195ac3ad77726536e79b156410bc0308542a713d1608/flake8_typing_imports-1.17.0-py2.py3-none-any.whl", hash = "sha256:4ec816ce0f4772ffd0b812a0bfd22883f699ad88dc945a67694246ca2ad50e19", size = 7820, upload-time = "2025-10-09T19:20:36.913Z" },
+    { url = "https://files.pythonhosted.org/packages/78/25/585127324bb6652d1770711042eeb1f22b2ff64719f1ff60529fcedf5745/flake8_typing_imports-1.19.0-py2.py3-none-any.whl", hash = "sha256:241cb3524cc473a56b2bc2b6824631c5fc87d209543b03fdae74956b200ec0fa", size = 8028, upload-time = "2026-10-09T14:46:43.502Z" },
 ]
 
 [[package]]
@@ -1363,7 +1363,7 @@ provides-extras = ["alembic"]
 dev = [
     { name = "black", specifier = "==26.10.1" },
     { name = "flake8", specifier = "==7.5.0" },
-    { name = "flake8-tergeo", specifier = "==26.9.24.0" },
+    { name = "flake8-tergeo", specifier = "==26.11.30.0" },
     { name = "isort", specifier = "==9.0.2" },
     { name = "mypy", specifier = "==2.4.1" },
     { name = "pre-commit", specifier = "==4.7.0" },
