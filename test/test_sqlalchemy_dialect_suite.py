@@ -243,6 +243,9 @@ class JSONTest(_JSONTest):
     def test_index_cross_casts(self):
         pytest.skip("JSON joins are not supported")
 
+    def test_index_distinct_per_statement(self):
+        pytest.skip("JSON-based filtering is not supported")
+
 
 class BizarroCharacterTest(_BizarroCharacterTest):
 
