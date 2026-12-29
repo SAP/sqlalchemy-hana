@@ -1376,7 +1376,7 @@ dev = [
     { name = "pylint-per-file-ignores", specifier = "==4.0.0" },
     { name = "pyupgrade", specifier = "==3.22.0" },
     { name = "toml-sort", specifier = "==0.26.0" },
-    { name = "types-hdbcli", specifier = "==2.30.0.20261122" },
+    { name = "types-hdbcli", specifier = "==2.31.0.20261226" },
     { name = "typing-extensions", specifier = "==4.16.0" },
     { name = "uv", specifier = "==0.14.0" },
     { name = "yesqa", specifier = "==1.5.0" },
@@ -1433,11 +1433,11 @@ wheels = [
 
 [[package]]
 name = "types-hdbcli"
-version = "2.30.0.20261122"
+version = "2.31.0.20261226"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d1/b7/1da648863d40cede54ac424fdc2a29481a76ea7e5fbc3a90e9dff81d4a48/types_hdbcli-2.30.0.20261122.tar.gz", hash = "sha256:ea6e39ba45377f8b93adc85d793255a7eeba900213cc50ae1f13cf0b2876153e", size = 11285, upload-time = "2026-11-22T08:57:35.735Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0c/7b/61e33b53031b1d38e0a879e562dda07f949c4f2ebac35e974687620c592b/types_hdbcli-2.31.0.20261226.tar.gz", hash = "sha256:af1cf32dfb8068d864b997dc1ac3401b7d800b4d05f152018c6e638ad3c2bc69", size = 11329, upload-time = "2026-12-26T07:56:35.385Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/34/24/32bd4575ed572473c6c7a617e87aa082ddf1c1c0964e20cb2e148669434c/types_hdbcli-2.30.0.20261122-py3-none-any.whl", hash = "sha256:c4d42a15be360b96359bafdeefd1a04455ca786b0473093ec0513f563e2ceb68", size = 9792, upload-time = "2026-11-22T08:57:34.824Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/5e/c8d2235f8a6790e951a9e34cf1f4db9f8151716d098f90bbf9004f0b425c/types_hdbcli-2.31.0.20261226-py3-none-any.whl", hash = "sha256:a660be8f47fd512b373ebc232a9c54b1d4e17947e4d71186d16cd20b67f948b7", size = 9785, upload-time = "2026-12-26T07:56:34.582Z" },
 ]
 
 [[package]]
