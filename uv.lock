@@ -364,7 +364,7 @@ wheels = [
 
 [[package]]
 name = "diff-cover"
-version = "12.0.0"
+version = "12.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "chardet" },
@@ -372,9 +372,9 @@ dependencies = [
     { name = "pluggy" },
     { name = "pygments" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bb/7c/2eacf48c132ca9a11e3186aaedc9d70b62b8abab4b9e911f7d57d74e5000/diff_cover-12.0.0.tar.gz", hash = "sha256:2781d647f53f05745fda6e429de4de8d4c21acac423daa9914c94b564f5d4b83", size = 113122, upload-time = "2026-12-04T01:20:35.868Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ef/55/b4db15108a731265014c083d32244e5b7d88d5785f86e89a0dcea6c2f373/diff_cover-12.1.0.tar.gz", hash = "sha256:66dc744196ee2ee1128a6094da27b57d5cdb5ed0780642345195f171063a6085", size = 115061, upload-time = "2026-12-29T04:51:45.485Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ac/f0/4dafb213a9a28715084a5d9f6feed0e8946e42d6347e68a78e7dfefc2f0c/diff_cover-12.0.0-py3-none-any.whl", hash = "sha256:c42473c76db8d8e78477e8562988aab1dcfa4da9637dda7e09df746e2383ad55", size = 64928, upload-time = "2026-12-04T01:20:34.646Z" },
+    { url = "https://files.pythonhosted.org/packages/96/37/e1b464bf3634d6afb05f428e96e59f877292c23fe06b14e750912c9d4c49/diff_cover-12.1.0-py3-none-any.whl", hash = "sha256:38489ab2596970f96bd37fa8a7e9b6832d74e23983c631cfe5f278f35f1875c1", size = 65314, upload-time = "2026-12-29T04:51:44.586Z" },
 ]
 
 [[package]]
@@ -1388,7 +1388,7 @@ dev = [
 ]
 test = [
     { name = "coverage", extras = ["toml"], specifier = "==7.18.1" },
-    { name = "diff-cover", extras = ["toml"], specifier = "==12.0.0" },
+    { name = "diff-cover", extras = ["toml"], specifier = "==12.1.0" },
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-cov", specifier = "==7.1.0" },
     { name = "pytest-randomly", specifier = "==5.1.0" },
